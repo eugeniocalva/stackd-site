@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Soporte · Stack'd</title>
-  <meta name="description" content="Ayuda para Stack'd: primeros pasos, copias de seguridad, importación de extractos bancarios, compras y Bank Connect, y cómo contactar con el estudio.">
+  <meta name="description" content="Ayuda para Stack'd: primeros pasos, copias de seguridad, importación de extractos bancarios, compras, y cómo contactar con el estudio.">
   <link rel="canonical" href="https://stackdplatform.com/es/support">
   <link rel="alternate" hreflang="en" href="https://stackdplatform.com/support">
   <link rel="alternate" hreflang="fr" href="https://stackdplatform.com/fr/support">
@@ -17,7 +17,7 @@
   <meta property="og:site_name" content="Stack'd Development Studio">
   <meta property="og:url" content="https://stackdplatform.com/es/support">
   <meta property="og:title" content="Soporte · Stack'd">
-  <meta property="og:description" content="Ayuda para Stack'd: primeros pasos, copias de seguridad, importación de extractos bancarios, compras y Bank Connect, y cómo contactar con el estudio.">
+  <meta property="og:description" content="Ayuda para Stack'd: primeros pasos, copias de seguridad, importación de extractos bancarios, compras, y cómo contactar con el estudio.">
   <meta property="og:locale" content="es_ES">
   <meta property="og:image" content="https://stackdplatform.com/img/og.png">
   <meta property="og:image:type" content="image/png">
@@ -117,7 +117,7 @@
         "name": "¿Cómo borro todos mis datos?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "En Otros y ajustes, dentro de la Zona de riesgo, está Restablecer de fábrica, que borra para siempre cada cuenta, presupuesto y movimiento. Desinstalar la app hace lo mismo. Eso cubre todo lo que registras, porque solo se guarda en tu dispositivo. Si has usado Bank Connect, desconecta antes cada banco vinculado: así se borra el registro del enlace en el servidor. Para cualquier cosa sobre esos registros que la app no pueda hacer por sí misma, escribe a hi\u0040stackdplatform.com."
+          "text": "En Otros y ajustes, dentro de la Zona de riesgo, está Restablecer de fábrica, que borra para siempre cada cuenta, presupuesto y movimiento. Desinstalar la app hace lo mismo. Eso cubre todo lo que registras, porque solo se guarda en tu dispositivo. Para cualquier cosa sobre esos registros que la app no pueda hacer por sí misma, escribe a hi\u0040stackdplatform.com."
         }
       },
       {
@@ -125,7 +125,7 @@
         "name": "¿Qué es gratis y qué es de pago?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Stack'd es gratis, con dos compras opcionales. El plan gratuito te da hasta dos cuentas y las categorías que trae la app; todo lo demás, desde los movimientos recurrentes hasta el simulador de préstamos, la importación de extractos, los widgets y la exportación CSV, está incluido. Stack'd Pro es una compra única que quita esos dos límites. Bank Connect, el enlace bancario opcional, es una suscripción. Ambos precios se muestran en la app antes de comprar, en tu moneda."
+          "text": "Stack'd es gratis, con una compra opcional. El plan gratuito te da hasta dos cuentas y las categorías que trae la app; todo lo demás, desde los movimientos recurrentes hasta el simulador de préstamos, la importación de extractos, los widgets y la exportación CSV, está incluido. Stack'd Pro es una compra única que quita esos dos límites. Su precio se muestra en la app antes de comprar, en tu moneda."
         }
       },
       {
@@ -146,34 +146,10 @@
       },
       {
         "@type": "Question",
-        "name": "¿Cómo cancelo la suscripción a Bank Connect?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "En tu tienda, no en Stack'd. En Android, Google Play → tu perfil → Pagos y suscripciones → Suscripciones. En iPhone, Ajustes → tu nombre → Suscripciones. El periodo en curso dura hasta su final, y las actualizaciones se detienen entonces."
-        }
-      },
-      {
-        "@type": "Question",
         "name": "¿Puedo pedir un reembolso?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Los reembolsos de ambos productos los gestiona la tienda que cobró el pago, según sus propias normas: Google Play o el App Store. No podemos emitirlos nosotros, porque el dinero nunca pasa por nosotros. Si algo va mal en la app, escríbenos igualmente e intentaremos arreglarlo."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Qué pasa con mis enlaces bancarios si dejo de pagar?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Las actualizaciones se detienen en cuanto termina la suscripción. Tus conexiones se conservan 14 días para que, si renuevas, sigas donde lo dejaste; después se revocan y se borran sus registros en el servidor. Los movimientos ya importados se quedan en la app, en tu dispositivo, tal como estaban."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Cómo desconecto un banco?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Abre Otros y ajustes → Banca en línea y toca Desconectar junto al banco. Así se revoca el acceso en tu banco y se borra el registro del enlace en el servidor de Stack'd. Los movimientos ya importados son tuyos y se quedan en la app."
+          "text": "Los reembolsos los gestiona la tienda que cobró el pago, según sus propias normas: Google Play o el App Store. No podemos emitirlos nosotros, porque el dinero nunca pasa por nosotros. Si algo va mal en la app, escríbenos igualmente e intentaremos arreglarlo."
         }
       }
     ]
@@ -231,7 +207,7 @@
          See docs/broker-runbook.md step 6 in the app repo. -->
     <div class="doc-body" style="max-width: 72ch; margin-bottom: clamp(24px, 4vw, 40px);">
       <h2 id="status" style="margin-top: 0;">Estado del servicio</h2>
-      <p>Todo funciona con normalidad. Stack'd funciona sin conexión, así que la app sigue funcionando pase lo que pase aquí; solo la Banca en línea depende de nuestro servidor. Si algo falla, lo publicamos en esta línea.</p>
+      <p>Todo funciona con normalidad. Stack'd funciona sin conexión y no depende de ningún servidor nuestro, así que sigue funcionando pase lo que pase aquí. Si algo falla, lo publicamos en esta línea.</p>
     </div>
 
     <div class="help-grid">
@@ -294,15 +270,15 @@
         </details>
         <details>
           <summary>¿Cómo borro todos mis datos?</summary>
-          <p>En Otros y ajustes, dentro de la Zona de riesgo, está Restablecer de fábrica, que borra para siempre cada cuenta, presupuesto y movimiento. Desinstalar la app hace lo mismo. Eso cubre todo lo que registras, porque solo se guarda en tu dispositivo. Si has usado Bank Connect, desconecta antes cada banco vinculado: así se borra el registro del enlace en el servidor. Para cualquier cosa sobre esos registros que la app no pueda hacer por sí misma, escribe a <!--email_off--><a href="mailto:hi@stackdplatform.com">hi@stackdplatform.com</a><!--/email_off-->.</p>
+          <p>En Otros y ajustes, dentro de la Zona de riesgo, está Restablecer de fábrica, que borra para siempre cada cuenta, presupuesto y movimiento. Desinstalar la app hace lo mismo. Eso cubre todo lo que registras, porque solo se guarda en tu dispositivo. Para cualquier cosa sobre esos registros que la app no pueda hacer por sí misma, escribe a <!--email_off--><a href="mailto:hi@stackdplatform.com">hi@stackdplatform.com</a><!--/email_off-->.</p>
         </details>
       </div>
 
-      <h2 style="margin-top: clamp(40px, 6vw, 72px);">Compras y Bank Connect</h2>
+      <h2 style="margin-top: clamp(40px, 6vw, 72px);">Compras</h2>
       <div class="faq">
         <details>
           <summary>¿Qué es gratis y qué es de pago?</summary>
-          <p>Stack'd es gratis, con dos compras opcionales. El plan gratuito te da hasta dos cuentas y las categorías que trae la app; todo lo demás, desde los movimientos recurrentes hasta el simulador de préstamos, la importación de extractos, los widgets y la exportación CSV, está incluido. <b>Stack'd Pro</b> es una compra única que quita esos dos límites. <b>Bank Connect</b>, el enlace bancario opcional, es una suscripción. Ambos precios se muestran en la app antes de comprar, en tu moneda.</p>
+          <p>Stack'd es gratis, con una compra opcional. El plan gratuito te da hasta dos cuentas y las categorías que trae la app; todo lo demás, desde los movimientos recurrentes hasta el simulador de préstamos, la importación de extractos, los widgets y la exportación CSV, está incluido. <b>Stack'd Pro</b> es una compra única que quita esos dos límites. Su precio se muestra en la app antes de comprar, en tu moneda.</p>
         </details>
         <details>
           <summary>¿Qué desbloquea Stack'd Pro?</summary>
@@ -313,20 +289,8 @@
           <p>Abre <b>Otros y ajustes → Compras en la app</b> y toca <b>Restaurar compra</b>. Cualquier dispositivo con la misma cuenta de Google o Apple que hizo la compra recupera el desbloqueo, sin coste adicional. Tus datos no viajan con la compra: muévelos con una exportación y una importación CSV, como se explica arriba.</p>
         </details>
         <details>
-          <summary>¿Cómo cancelo la suscripción a Bank Connect?</summary>
-          <p>En tu tienda, no en Stack'd. En Android, Google Play → tu perfil → <b>Pagos y suscripciones → Suscripciones</b>. En iPhone, Ajustes → tu nombre → <b>Suscripciones</b>. El periodo en curso dura hasta su final, y las actualizaciones se detienen entonces.</p>
-        </details>
-        <details>
           <summary>¿Puedo pedir un reembolso?</summary>
-          <p>Los reembolsos de ambos productos los gestiona la tienda que cobró el pago, según sus propias normas: Google Play o el App Store. No podemos emitirlos nosotros, porque el dinero nunca pasa por nosotros. Si algo va mal en la app, escríbenos igualmente e intentaremos arreglarlo.</p>
-        </details>
-        <details>
-          <summary>¿Qué pasa con mis enlaces bancarios si dejo de pagar?</summary>
-          <p>Las actualizaciones se detienen en cuanto termina la suscripción. Tus conexiones se conservan 14 días para que, si renuevas, sigas donde lo dejaste; después se revocan y se borran sus registros en el servidor. Los movimientos ya importados se quedan en la app, en tu dispositivo, tal como estaban.</p>
-        </details>
-        <details>
-          <summary>¿Cómo desconecto un banco?</summary>
-          <p>Abre <b>Otros y ajustes → Banca en línea</b> y toca <b>Desconectar</b> junto al banco. Así se revoca el acceso en tu banco y se borra el registro del enlace en el servidor de Stack'd. Los movimientos ya importados son tuyos y se quedan en la app.</p>
+          <p>Los reembolsos los gestiona la tienda que cobró el pago, según sus propias normas: Google Play o el App Store. No podemos emitirlos nosotros, porque el dinero nunca pasa por nosotros. Si algo va mal en la app, escríbenos igualmente e intentaremos arreglarlo.</p>
         </details>
       </div>
     </div>
